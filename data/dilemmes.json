@@ -1,0 +1,26 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 2.11 sauf mention.",
+  "motifsPerNight": {
+    "chapter1": 1,
+    "chapter1FromNight": 3,
+    "chapters2to3": 2,
+    "chapters4to5": 3
+  },
+  "minSecondsBetweenMotifs": 60,
+  "meetingWindow": {
+    "seconds": 5,
+    "speedAdjustment": 0.15
+  },
+  "geometry": {
+    "sharedChannelMaxUnits": 1,
+    "fakeFisherPatrolMaxUnits": 6,
+    "ambushAndUsefulWreckRadiusUnits": 4,
+    "usefulWreckFullBeamSeconds": 5
+  },
+  "opposedUrgencyMinAngleDegrees": 120,
+  "realDilemmasPerNight": {
+    "fromChapter": 2,
+    "count": 2,
+    "_note": "Sections 2.11 et 10.2."
+  }
+}

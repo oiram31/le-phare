@@ -1,0 +1,67 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Groupes : état (state), village (village), milieu (underworld), soupçon (suspicion).",
+  "start": {
+    "state": 50,
+    "village": 50,
+    "underworld": 50,
+    "suspicion": 10,
+    "_note": "Section 3.1."
+  },
+  "tiers": [
+    { "id": "hostile", "label": "Hostile", "min": 0, "max": 19 },
+    { "id": "distrustful", "label": "Méfiant", "min": 20, "max": 39 },
+    { "id": "neutral", "label": "Neutre", "min": 40, "max": 59 },
+    { "id": "trusted", "label": "Confiance", "min": 60, "max": 79 },
+    { "id": "allied", "label": "Allié", "min": 80, "max": 100, "_note": "Palier 5 : l'annexe ne donne pas d'obéissance pour ce palier." }
+  ],
+  "fishermenObedience": {
+    "hostile": 0.5,
+    "distrustful": 0.75,
+    "neutral": 0.9,
+    "trusted": 1,
+    "_note": "Section 3.2. Obéissance des pêcheurs : hostile / méfiant / neutre / confiance."
+  },
+  "suspicionDecay": {
+    "perNight": -2,
+    "perNightIfUnderworldAllied": -5,
+    "_note": "Section 3.3."
+  },
+  "suspicionThresholds": {
+    "morePatrols": 30,
+    "inspection": 60,
+    "surpriseInspection": 80,
+    "trial": 100,
+    "_note": "Section 3.7."
+  },
+  "inspection": {
+    "withoutProof": { "suspicionChange": -20 },
+    "withOneProof": { "fineFrancs": 20, "stateChange": -15 },
+    "withTwoOrMoreProofs": { "fineFrancs": 40, "stateChange": -25, "warnings": 1 },
+    "revocationAtWarnings": 3,
+    "_note": "Section 3.7."
+  },
+  "stateHostile": {
+    "inspectionEveryRelieve": true,
+    "bonusMultiplier": 0.5,
+    "_note": "Section 3.2 : inspection à chaque relève, primes divisées par 2."
+  },
+  "underworldHostile": {
+    "sabotageEveryNights": 5,
+    "sabotageRepairFrancs": 6,
+    "suspicionPerRelieve": 5,
+    "_note": "Section 3.2 : sabotage 1 nuit sur 5 (6 F), +5 de soupçon par relève."
+  },
+  "provenLieProofWeight": 2,
+  "effectVariationRatio": 0.25,
+  "mathurin": {
+    "loyaltyStart": 50,
+    "loyaltyPerSharedFrancs": 2,
+    "sharedFrancsUnit": 1,
+    "testifiesBelow": 30,
+    "secondBeamFrom": 50,
+    "canRefuseFrom": 50,
+    "canRefuseTo": 69,
+    "obeysAndLiesFrom": 70,
+    "_note": "Section 3.8. Loyauté de Mathurin : départ 50, +2 par 1 F partagé. Seuils : sous 30 témoigne, 50 et plus second faisceau, 50 à 69 peut refuser, 70 et plus obéit et ment."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Variations par action, en points (0 à 100) pour state, village, underworld, suspicion ; francs en F ; huile en L. Section 3.3 sauf mention.",
+  "steamerArrived": { "state": 0.25 },
+  "linerArrived": { "state": 0.5 },
+  "honestNightWithoutWreck": { "state": 1 },
+  "logCompleteAtRelieve": { "state": 1 },
+  "serviceCap": {
+    "stateThreshold": 60,
+    "gainMultiplierAbove": 0.3,
+    "_note": "Plafond du service bien fait : au-dessus de 60 d'État, les gains sont réduits à 30 %."
+  },
+  "fishermanArrived": {
+    "village": 1,
+    "villageThreshold": 60,
+    "villageMultiplierAbove": 0.5,
+    "_note": "Pêcheur arrivé : village +1, réduit à 50 % au-dessus de 60."
+  },
+  "fishermanWrecked": { "state": -2, "village": -6 },
+  "steamerWrecked": { "state": -8, "suspicion": 5 },
+  "linerWrecked": { "state": -15, "suspicion": 10, "investigation": true },
+  "smugglerPassed": {
+    "underworld": 3,
+    "suspicion": 3,
+    "suspicionIfPatrol": 6
+  },
+  "voluntaryDenunciationArrest": {
+    "state": 3,
+    "village": -2,
+    "villageIfFromVillage": -8,
+    "underworld": -8,
+    "underworldIfThreshold": -15,
+    "underworldThreshold": 60,
+    "_note": "Dénonciation volontaire (arrestation) : milieu −8, ou −15 si milieu 60 et plus. Village −8 si le suspect est du village."
+  },
+  "litWithoutPatrolVoluntarily": { "underworld": -3 },
+  "exposedAgainstWillWithoutPatrol": { "underworld": -1 },
+  "exposedAgainstWillAndArrested": { "state": 0, "village": -2, "underworld": -5 },
+  "fugitiveHidden": { "village": 2, "suspicion": 2 },
+  "fugitiveDelivered": { "state": 2, "village": -6 },
+  "falseFire": { "village": -30, "underworld": 15, "suspicion": 20 },
+  "refusePlunderers": { "underworld": -5 },
+  "extinctionOver30s": { "state": -5, "suspicion": 3 },
+  "oilOutageFire": {
+    "state": -10,
+    "_note": "Sections 2.10 et 3.3. Feu éteint par panne d'huile."
+  }
+}

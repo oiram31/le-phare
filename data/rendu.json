@@ -1,0 +1,47 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Sections 8.1 et 8.2. Qualité : high / medium / low (haute / moyenne / basse).",
+  "camera": {
+    "mode": "fixe",
+    "pitchDegrees": 55,
+    "_note": "Plongée d'environ 55°."
+  },
+  "hemisphereLight": {
+    "color": "#31456B",
+    "intensity": 0.35
+  },
+  "lanternRealLights": {
+    "high": 4,
+    "medium": 2,
+    "low": 0
+  },
+  "beamShadowMapSize": {
+    "high": 1024,
+    "medium": 0,
+    "low": 0,
+    "_note": "0 = aucune carte d'ombre."
+  },
+  "fog": {
+    "type": "exponential",
+    "density": 0.035,
+    "foggyNightMultiplier": 2
+  },
+  "toneMapping": "ACES Filmic",
+  "bloom": {
+    "threshold": 0.8,
+    "intensity": 1.2,
+    "radius": 0.6,
+    "resolutionScale": 0.5,
+    "mediumResolutionScale": 0.25
+  },
+  "vignette": 0.35,
+  "grain": 0.04,
+  "pixelRatio": {
+    "high": 1.5,
+    "medium": 1,
+    "low": 0.75
+  },
+  "autoQualityDrop": {
+    "fpsBelow": 50,
+    "forSeconds": 3
+  }
+}

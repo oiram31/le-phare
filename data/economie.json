@@ -1,0 +1,89 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Francs en F, huile en L, vivres en jours, état et soupçon en points.",
+  "start": {
+    "francs": 0,
+    "oilLiters": 40,
+    "oilTankLiters": 80,
+    "lampCondition": 1,
+    "foodDays": 8,
+    "_note": "Section 5.1."
+  },
+  "withoutFood": {
+    "rotationSlowerBy": 0.3,
+    "_note": "Section 5.1 : sans vivres, la rotation est 30 % plus lente."
+  },
+  "salaryPerNightFrancs": 4,
+  "steamerBonusFrancs": 4,
+  "linerBonusFrancs": 8,
+  "bonusHalvedBelowState": 40,
+  "subsidy": {
+    "perRelieveFrancs": 18,
+    "stateMin": 60
+  },
+  "voluntaryDenunciationBonusFrancs": 5,
+  "deliveredFugitiveBonusFrancs": 2,
+  "smugglerPassedBonus": {
+    "francs": 5,
+    "oilLiters": 3,
+    "alliedMultiplier": 1.25
+  },
+  "plunderersAfterFalseFireFrancs": { "min": 40, "max": 60 },
+  "fishBasketFoodDaysPerFisherman": 0.5,
+  "oilResale": {
+    "pricePerLiterFrancs": 0.4,
+    "aboveLiters": 30,
+    "underworldMinTier": "neutral"
+  },
+  "officialOil": {
+    "pricePerLiterFrancs": 2,
+    "alliedPricePerLiterFrancs": 1.5,
+    "maxLitersPerRelieve": 20
+  },
+  "blackMarketOil": {
+    "pricePerLiterFrancs": { "neutral": 1, "trusted": 0.8, "allied": 0.6 },
+    "unavailableBelowTier": "neutral",
+    "_note": "Section 5.3. « Impossible sous neutre » : impossible en hostile et en méfiant."
+  },
+  "lampRepairFrancsPer5PercentCondition": 1,
+  "food": {
+    "francsPerDay": 0.5,
+    "freeIfVillageTier": "trusted"
+  },
+  "bribe": {
+    "francs": 10,
+    "suspicionChange": -15,
+    "nextSuspectsFrancs": 5,
+    "_note": "Sections 5.3 et 5.7 : +5 F pour chaque suivant du chapitre."
+  },
+  "mathurinShareFrancsPerNight": 1,
+  "relieve": {
+    "everyNights": 4,
+    "alsoAtChapterEnd": true,
+    "_note": "Sections 5.4 et 6.1."
+  },
+  "expectedConsumption": {
+    "baseLiters": 3,
+    "perHonestBoatLiters": 1.2
+  },
+  "officialRation": {
+    "multiplier": 4,
+    "baseFactor": 0.9,
+    "stateCenter": 50,
+    "stateDivisor": 250,
+    "_formula": "4 × attendu moyen × (0,9 + (État − 50) / 250)"
+  },
+  "consumptionTooLow": {
+    "belowRatio": 0.8,
+    "suspicionChange": 15
+  },
+  "wasteful": {
+    "aboveRatio": 1.4,
+    "stateChange": -3
+  },
+  "richKeeper": {
+    "francsThreshold": 200,
+    "fromChapter": 3,
+    "suspicionPerRelieve": 5,
+    "_note": "Section 5.7."
+  }
+}

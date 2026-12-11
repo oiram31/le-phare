@@ -1,0 +1,53 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Ne pas modifier les chiffres sans le designer de systèmes.",
+  "passageGain": {
+    "standby": 0.25,
+    "normal": 0.6,
+    "fullBeam": 0.9,
+    "_note": "Section 2.3. Exposition gagnée par passage dans le faisceau."
+  },
+  "darkDecayPerSecond": -0.03,
+  "spottedAt": 1,
+  "grazingLight": {
+    "consumesAs": "standby",
+    "radiusUnits": 1.5,
+    "_note": "Lumière rasante (volet bas), sections 2.4 et 2.11."
+  },
+  "drift": {
+    "nearReefsPerSecond": 0.1,
+    "openWaterPerSecond": 0.03,
+    "groundingAt": 1,
+    "_note": "Section 2.4. Dérive en fraction de la jauge d'exposition par seconde ; échouage à 100 %."
+  },
+  "hiddenBoatKnowledge": {
+    "min": 0.4,
+    "max": 0.9,
+    "_note": "Section 2.4. Connaissance d'un bateau caché, entre 40 et 90 %."
+  },
+  "foghorn": {
+    "knowledgeBonus": 0.3,
+    "durationSeconds": 10,
+    "cooldownSeconds": 20,
+    "reinforced": {
+      "cooldownSeconds": 12,
+      "rangeMultiplier": 1.5
+    },
+    "_note": "Sections 2.4 et 5.5. Corne de brume ; version renforcée (amélioration « Corne renforcée »)."
+  },
+  "suspicionWithoutHonestNearby": 3,
+  "colouredScreen": {
+    "exposesGuidedBoatAt": 0.2,
+    "radiusUnits": 1.5,
+    "_note": "Sections 2.4 et 2.11. Écran coloré."
+  },
+  "codedSignalSuspicionSeen": 10,
+  "unrecordedExtinctionSeconds": 30,
+  "honestWitnessNearbyUnits": 2,
+  "map": {
+    "widthUnits": 32,
+    "heightUnits": 18,
+    "_note": "Section 2.9."
+  },
+  "disguisedBoatsShare": 0.15,
+  "_doubt": "Les lignes « Lumière rasante », « Carte » et « Témoin honnête proche » sont rangées ici par l'annexe, même si elles relèvent d'autres systèmes."
+}

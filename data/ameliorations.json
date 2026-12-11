@@ -1,0 +1,68 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 5.5. requires = condition d'achat telle qu'écrite dans l'annexe.",
+  "barometer": {
+    "francs": 25,
+    "requires": "officiel"
+  },
+  "longLens": {
+    "francs": 30,
+    "requires": "village ou État neutre",
+    "identityRangeFraction": 0.6
+  },
+  "reinforcedFoghorn": {
+    "francs": 35,
+    "requires": "village neutre"
+  },
+  "tank110": {
+    "francs": 40,
+    "requires": "officiel",
+    "oilTankLiters": 110
+  },
+  "towerCache": {
+    "francs": 45,
+    "requires": "milieu neutre",
+    "hiddenOilLiters": 20
+  },
+  "colouredScreens": {
+    "francs": 50,
+    "requires": "milieu neutre"
+  },
+  "fresnel1": {
+    "francs": 60,
+    "requires": "État neutre",
+    "rangeChange": 0.2
+  },
+  "shutter": {
+    "francs": 70,
+    "requires": "milieu neutre"
+  },
+  "marineLongLens": {
+    "francs": 80,
+    "requires": "État en confiance",
+    "identityRangeFraction": 1
+  },
+  "tank140": {
+    "francs": 90,
+    "requires": "après le réservoir 110 L",
+    "oilTankLiters": 140
+  },
+  "lowShutter": {
+    "francs": 90,
+    "requires": "milieu en confiance"
+  },
+  "keeperBoat": {
+    "francs": 100,
+    "requires": "village en confiance",
+    "rescuesPerNight": 1
+  },
+  "steamLamp": {
+    "francs": 120,
+    "requires": "État en confiance, chapitre 2",
+    "oilChange": -0.25
+  },
+  "fresnel2": {
+    "francs": 140,
+    "requires": "après Fresnel I",
+    "rangeChange": 0.4
+  }
+}

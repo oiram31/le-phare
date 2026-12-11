@@ -1,0 +1,24 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Ne pas modifier les chiffres sans le designer de systèmes.",
+  "holdToBeam": {
+    "minMilliseconds": 200,
+    "openWaterOnly": true,
+    "_note": "Sections 2.7 et 7. Appui pour retenir le faisceau."
+  },
+  "pointOffsetUnits": 1.5,
+  "deadZoneUnits": 1.5,
+  "doubtDistanceUnits": 0.5,
+  "voluntaryExposureAimSecondsMin": 1,
+  "slowMotion": {
+    "timeScale": 0.25,
+    "reserveSeconds": 6,
+    "refillSeconds": 5,
+    "refillAmountSeconds": 1,
+    "_note": "Section 7. Ralenti : temps ×0,25, réserve de 6 s, +1 s toutes les 5 s."
+  },
+  "boatCard": {
+    "maxLines": 3,
+    "maxButtons": 2,
+    "_note": "Section 7. Fiche d'un bateau."
+  }
+}

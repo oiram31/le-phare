@@ -1,0 +1,58 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Ne pas modifier les chiffres sans le designer de systèmes.",
+  "settings": {
+    "off": {
+      "range": 0,
+      "oilPerMinute": 0
+    },
+    "standby": {
+      "range": 0.35,
+      "oilPerMinute": 0.5,
+      "revealSeconds": 3
+    },
+    "normal": {
+      "range": 0.7,
+      "oilPerMinute": 1.5,
+      "revealSeconds": 1.5
+    },
+    "fullBeam": {
+      "range": 1,
+      "oilPerMinute": 3,
+      "revealSeconds": 0.8,
+      "_note": "Portée en fraction de la portée maximale ; huile en litres par minute ; temps de révélation d'un bateau faisceau retenu (section 2.2)."
+    }
+  },
+  "rotation": {
+    "turnEverySeconds": 15,
+    "flashesPerTurn": 3,
+    "_note": "Sections 2.3 et 2.7."
+  },
+  "rhythm": {
+    "graceSeconds": 4,
+    "honestDriftWhenBrokenMultiplier": 1.3,
+    "honestDriftWhenRespectedMultiplier": 0.7,
+    "shadowAnticipationSeconds": 2,
+    "_note": "Section 2.7. Dérive des honnêtes non éclairés : ×1,3 si le rythme est cassé, ×0,7 s'il est respecté."
+  },
+  "backupLantern": {
+    "oilLiters": 3,
+    "standbyOnly": true,
+    "perNight": 1,
+    "_note": "Section 2.10."
+  },
+  "wear": {
+    "normalPerMinute": -0.01,
+    "fullBeamPerMinute": -0.025,
+    "stormPerStorm": -0.05,
+    "_note": "Section 5.4. Usure de l'état de la lampe, en fraction de l'état."
+  },
+  "flicker": {
+    "belowCondition": 0.3,
+    "_note": "Section 5.1. La lampe vacille sous 30 % d'état."
+  },
+  "cleaning": {
+    "conditionGain": 0.05,
+    "dimSeconds": 3,
+    "_note": "Section 7.1. Nettoyer la lentille : +5 % d'état, lampe assombrie 3 s."
+  }
+}

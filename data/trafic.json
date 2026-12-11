@@ -1,0 +1,42 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Les formules sont stockées avec leurs coefficients et une chaîne _formula lisible. Section 3.5 sauf mention.",
+  "chapterCoefficient": {
+    "base": 1,
+    "perExtraChapter": 0.3,
+    "_formula": "k = 1 + 0,3 × (chapitre − 1)"
+  },
+  "fishermenPerNight": {
+    "base": 4,
+    "_formula": "4 × k. Fixe : le village pêche quoi qu'il arrive."
+  },
+  "steamersPerNight": {
+    "base": 1.5,
+    "stateDivisor": 100,
+    "_formula": "(1,5 + État / 100) × k"
+  },
+  "linerChance": {
+    "base": 0.3,
+    "stateDivisor": 250,
+    "_formula": "30 % + État / 250"
+  },
+  "smugglers": {
+    "attemptsPerK": 3,
+    "baseChance": 0.35,
+    "underworldDivisor": 120,
+    "_formula": "3 × k tentatives, chacune réussie à 35 % + Milieu / 120"
+  },
+  "smugglersFromVillageShare": 0.4,
+  "patrolChance": {
+    "suspicionDivisor": 200,
+    "_formula": "Base du chapitre + Soupçon / 200",
+    "_note": "La base du chapitre est dans chapitres.json (patrolChance). Section 3.5 et 6.3."
+  },
+  "fugitives": {
+    "chancePerNight": 0.3,
+    "chancePerNightIfVillageTrusted": 0.4,
+    "_note": "Section 3.5. 30 % par nuit, 40 % si le village est en confiance."
+  },
+  "looters": {
+    "fromChapter": 3
+  }
+}

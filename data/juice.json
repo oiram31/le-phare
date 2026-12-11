@@ -1,0 +1,34 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 8.3.",
+  "traumaGain": {
+    "grounding": 0.5,
+    "arrest": 0.25,
+    "thunder": 0.35
+  },
+  "traumaChangePerSecond": -1.2,
+  "maxShake": {
+    "units": 0.25,
+    "rotationDegrees": 1
+  },
+  "boatSpottedFreezeFrameMilliseconds": 60,
+  "particlesMax": {
+    "high": 1500,
+    "low": 600
+  },
+  "uiDurationsMilliseconds": {
+    "notch": 180,
+    "sheet": 220,
+    "gauges": 400
+  },
+  "exposurePulseAbove": 0.7,
+  "transitionsSeconds": {
+    "dusk": 3,
+    "dawn": 2.5,
+    "page": 0.4,
+    "fade": 0.3
+  },
+  "vibrationsMilliseconds": {
+    "notch": 30,
+    "grounding": 120
+  }
+}

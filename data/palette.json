@@ -1,0 +1,37 @@
+{
+  "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 4.6.",
+  "sky": "#0A1424",
+  "sea": "#12304A",
+  "ridges": "#2E5A73",
+  "foamAndFog": "#A8C3CC",
+  "beam": {
+    "edges": "#FFD98A",
+    "core": "#FFF3D1"
+  },
+  "lanterns": {
+    "honest": "#F2A04B",
+    "patrol": "#7FB2E5"
+  },
+  "smuggler": {
+    "hull": "#1C2430",
+    "trim": "#5C6B7A"
+  },
+  "danger": "#D2463C",
+  "rocks": "#3A3F45",
+  "lighthouse": {
+    "stone": "#CFC7B8",
+    "bands": "#9E2B25"
+  },
+  "paper": "#E9DDC2",
+  "ink": "#2A2018",
+  "dawn": {
+    "warm": "#F4B88A",
+    "cool": "#8FA9C9"
+  },
+  "modelRecoloring": {
+    "method": "automatique par script",
+    "sharedMaterials": 10,
+    "maxMinutesPerPack": 30,
+    "_note": "L'annexe écrit « une dizaine de matériaux partagés » : 10 retenu. Un modèle moche est retravaillé un peu plus à la main."
+  }
+}
