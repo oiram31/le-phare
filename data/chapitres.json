@@ -2,9 +2,9 @@
   "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 6.3 sauf mention.",
   "nightsPerChapter": 6,
   "chapter1": {
-    "boatsMin": 8,
-    "boatsMax": 10,
-    "simultaneousBoats": 2,
+    "boatsMin": 10,
+    "boatsMax": 11,
+    "simultaneousBoats": 3,
     "stormChance": 0.1,
     "fogChance": 0,
     "patrolChance": 0.25,
