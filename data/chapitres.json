@@ -2,8 +2,9 @@
   "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 6.3 sauf mention.",
   "nightsPerChapter": 6,
   "chapter1": {
-    "boatsMin": 10,
-    "boatsMax": 11,
+    "firstNightBoats": 10,
+    "boatsMin": 13,
+    "boatsMax": 14,
     "simultaneousBoats": 3,
     "stormChance": 0.1,
     "fogChance": 0,
@@ -11,8 +12,8 @@
     "oilPerNightLiters": 11
   },
   "chapter2": {
-    "boatsMin": 11,
-    "boatsMax": 13,
+    "boatsMin": 14,
+    "boatsMax": 15,
     "simultaneousBoats": 3,
     "stormChance": 0.15,
     "fogChance": 0.1,
@@ -20,8 +21,8 @@
     "oilPerNightLiters": 13
   },
   "chapter3": {
-    "boatsMin": 13,
-    "boatsMax": 15,
+    "boatsMin": 15,
+    "boatsMax": 16,
     "simultaneousBoats": 3,
     "stormChance": 0.2,
     "fogChance": 0.3,

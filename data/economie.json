@@ -63,7 +63,7 @@
   },
   "expectedConsumption": {
     "baseLiters": 3,
-    "perHonestBoatLiters": 1.2
+    "perHonestBoatLiters": 0.85
   },
   "officialRation": {
     "multiplier": 4,
