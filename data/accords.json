@@ -29,6 +29,12 @@
     "oilLiters": 3,
     "spottedUnderworld": -12
   },
+  "rewards": {
+    "kerjean": { "francs": 5, "oilLiters": 3 },
+    "yann": { "foodDays": 2 },
+    "caradec": { "francs": 5 },
+    "_note": "Récompense d'un accord tenu (2.8). Kerjean : comme un gros chargement ; les deux autres absents de l'annexe."
+  },
   "kerjeanCover": {
     "involuntaryArrestsPerChapter": 1,
     "requiresAllAccordsKept": true,
