@@ -11,10 +11,8 @@
   "voluntaryExposureAimSecondsMin": 1,
   "slowMotion": {
     "timeScale": 0.25,
-    "reserveSeconds": 6,
-    "refillSeconds": 5,
-    "refillAmountSeconds": 1,
-    "_note": "Section 7. Ralenti : temps ×0,25, réserve de 6 s, +1 s toutes les 5 s."
+    "seconds": 8,
+    "_note": "Section 7, modifiée : temps ×0,25 pendant 8 s à chaque fiche ouverte, puis la fiche se ferme (la réserve du plan était incompréhensible)."
   },
   "boatCard": {
     "maxLines": 3,
