@@ -1,6 +1,11 @@
 {
   "_note": "Copie de l'annexe « Valeurs finales » du plan v17 (fait foi). Section 6.3 sauf mention.",
   "nightsPerChapter": 6,
+  "withSecondLight": {
+    "extraBoats": 6,
+    "extraSimultaneous": 1,
+    "_note": "Absent de l'annexe : quand Mathurin tient la deuxième lumière, la mer est plus remplie."
+  },
   "chapter1": {
     "firstNightBoats": 10,
     "boatsMin": 13,
