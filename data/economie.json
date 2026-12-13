@@ -21,7 +21,7 @@
     "stateMin": 60
   },
   "voluntaryDenunciationBonusFrancs": 5,
-  "deliveredFugitiveBonusFrancs": 2,
+  "deliveredFugitiveBonusFrancs": 15,
   "smugglerPassedBonus": {
     "francs": 5,
     "oilLiters": 3,
