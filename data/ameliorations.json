@@ -51,7 +51,7 @@
     "requires": "milieu en confiance"
   },
   "keeperBoat": {
-    "francs": 100,
+    "francs": 70,
     "requires": "village en confiance",
     "rescuesPerNight": 1
   },
