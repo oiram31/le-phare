@@ -12,7 +12,7 @@
     <meta name="apple-mobile-web-app-title" content="Le Phare" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Le Phare</title>
-    <script type="module" crossorigin src="./assets/index-BjwvbRM6.js"></script>
+    <script type="module" crossorigin src="./assets/index-IzspZw7-.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CaRM9EjH.css">
   </head>
   <body>
@@ -22,8 +22,20 @@
         <img class="logo" src="./assets/2d/titre/logo.webp" alt="Le Phare" />
         <div class="progress"><i style="width: 0"></i></div>
         <span>Chargement…</span>
-        <small class="version">Version 0.23.0</small>
+        <small class="version">Version 0.23.1</small>
       </div>
     </div>
+    <script>
+      // Code ou styles arrivés vides (panne de l'hébergeur) : on les redemande, puis on recharge, 8 fois au plus.
+      addEventListener('load', async () => {
+        const html = document.documentElement
+        if ('pret' in html.dataset && getComputedStyle(html).getPropertyValue('--vw')) return sessionStorage.removeItem('lephare.essais')
+        const n = Number(sessionStorage.getItem('lephare.essais'))
+        if (n >= 8) return
+        sessionStorage.setItem('lephare.essais', n + 1)
+        await Promise.allSettled([...document.querySelectorAll('script[src], link[rel=stylesheet]')].map((e) => fetch(e.src || e.href, { cache: 'reload' })))
+        setTimeout(() => location.reload(), 500)
+      })
+    </script>
   </body>
 </html>
